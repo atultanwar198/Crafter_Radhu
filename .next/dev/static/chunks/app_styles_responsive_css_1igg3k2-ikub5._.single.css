@@ -1,0 +1,451 @@
+/* [project]/app/styles/responsive.css [app-client] (css) */
+@media (max-width: 800px) {
+  .site-header {
+    height: 76px;
+    padding: 0 25px;
+  }
+
+  .main-nav {
+    gap: 19px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr .8fr;
+    min-height: 560px;
+    padding: 65px 6% 80px;
+  }
+
+  .hero-art {
+    transform-origin: 100%;
+    width: 320px;
+    height: 350px;
+    transform: scale(.86);
+  }
+
+  .hero-bottom {
+    left: 6%;
+    right: 6%;
+  }
+
+  .intro-section {
+    padding: 75px 7%;
+  }
+
+  .intro-stamp {
+    bottom: 17px;
+    right: 5%;
+    transform: scale(.8) rotate(12deg);
+  }
+
+  .gallery-section {
+    padding: 78px 6%;
+  }
+
+  .craft-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+@media (max-width: 560px) {
+  .site-header {
+    height: 70px;
+    padding: 0 20px;
+  }
+
+  .main-nav {
+    gap: 15px;
+    font-size: 10px;
+  }
+
+  .main-nav > a:first-child {
+    display: none;
+  }
+
+  .nav-contact {
+    padding: 10px 12px;
+  }
+
+  .hero {
+    min-height: unset;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 55px 25px 69px;
+    display: flex;
+  }
+
+  .hero h1 {
+    font-size: clamp(54px, 14vw, 73px);
+  }
+
+  .hero-description {
+    max-width: 340px;
+    font-size: 12px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-art {
+    transform-origin: center;
+    justify-self: center;
+    width: 100%;
+    max-width: 340px;
+    height: 320px;
+    margin: 18px auto -5px;
+    transform: scale(.78);
+  }
+
+  .hero-bottom {
+    bottom: 20px;
+    left: 25px;
+    right: 25px;
+  }
+
+  .intro-section {
+    grid-template-columns: 1fr;
+    gap: 23px;
+    padding: 62px 25px 73px;
+  }
+
+  .intro-content h2 {
+    font-size: 35px;
+  }
+
+  .intro-stamp {
+    transform-origin: 100% 100%;
+    bottom: 8px;
+    right: 16px;
+    transform: scale(.62) rotate(12deg);
+  }
+
+  .gallery-section {
+    padding: 68px 20px 76px;
+  }
+
+  .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+    margin-bottom: 25px;
+  }
+
+  .section-heading h2 {
+    font-size: 47px;
+  }
+
+  .section-heading > p {
+    max-width: 360px;
+  }
+
+  .gallery-tools {
+    padding: 12px;
+  }
+
+  .search-box kbd {
+    display: none;
+  }
+
+  .category-list {
+    gap: 7px;
+  }
+
+  .category-chip {
+    padding: 8px 10px;
+  }
+
+  .craft-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .craft-art {
+    min-height: 220px;
+  }
+
+  .craft-info {
+    min-height: 116px;
+  }
+
+  .contact-section {
+    padding: 72px 22px 79px;
+  }
+
+  .contact-section h2 {
+    font-size: 44px;
+  }
+
+  .contact-sparkle {
+    font-size: 23px;
+    top: 22px;
+    left: 9%;
+  }
+
+  .flower-left {
+    font-size: 34px;
+    bottom: 10px;
+    left: 2%;
+  }
+
+  .flower-right {
+    font-size: 34px;
+    top: 20px;
+    right: 4%;
+  }
+
+  .site-footer {
+    gap: 10px;
+    min-height: 72px;
+    padding: 14px 20px;
+    font-size: 8px;
+  }
+
+  .site-footer > span {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, :before, :after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+@media (max-width: 800px) {
+  .page-hero {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .about-doodle {
+    right: 9%;
+    transform: scale(.8) rotate(-15deg);
+  }
+
+  .story-section {
+    gap: 6%;
+    padding: 75px 7%;
+  }
+
+  .story-art {
+    min-height: 300px;
+  }
+
+  .values-section, .related-section {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .craft-detail {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .craft-detail-layout {
+    gap: 5%;
+  }
+
+  .craft-detail-art {
+    min-height: 350px;
+  }
+}
+
+@media (max-width: 560px) {
+  .main-nav {
+    display: none;
+  }
+
+  .mobile-menu {
+    place-items: center;
+    display: grid;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-art {
+    margin-bottom: -24px;
+  }
+
+  .hero-bottom {
+    text-decoration: none;
+  }
+
+  .home-intro {
+    padding-bottom: 80px;
+  }
+
+  .home-gallery {
+    padding-top: 65px;
+  }
+
+  .page-hero {
+    min-height: 330px;
+    padding: 70px 25px 63px;
+  }
+
+  .page-hero h1, .contact-page-hero h1 {
+    font-size: 52px;
+  }
+
+  .about-hero {
+    background: radial-gradient(circle at 91% 76%, #f6d79e 0 70px, transparent 71px),
+      var(--cream);
+  }
+
+  .about-doodle {
+    transform-origin: 100% 100%;
+    width: 84px;
+    height: 84px;
+    top: auto;
+    bottom: 8px;
+    right: 6%;
+    transform: scale(.65) rotate(-15deg);
+  }
+
+  .story-section {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 58px 25px 67px;
+  }
+
+  .story-art {
+    max-width: 390px;
+    min-height: 280px;
+  }
+
+  .story-copy h2, .values-section h2, .related-section h2 {
+    font-size: 39px;
+  }
+
+  .values-section, .related-section {
+    padding: 60px 20px 70px;
+  }
+
+  .values-section .section-heading {
+    gap: 10px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+
+  .value-card {
+    min-height: 0;
+    padding: 22px;
+  }
+
+  .value-card h3 {
+    margin-top: 12px;
+  }
+
+  .about-cta {
+    flex-direction: column;
+    gap: 0;
+    padding: 32px 20px 42px;
+  }
+
+  .about-cta p {
+    margin-bottom: 15px;
+  }
+
+  .crafts-hero {
+    background: radial-gradient(circle at 92% 78%, #e8b5ae 0 65px, transparent 66px),
+      var(--cream);
+  }
+
+  .page-hero-doodle {
+    font-size: 48px;
+    top: auto;
+    bottom: 16px;
+    right: 8%;
+  }
+
+  .crafts-page-gallery {
+    padding-top: 40px;
+  }
+
+  .contact-page-hero {
+    min-height: 400px;
+    padding: 75px 24px;
+  }
+
+  .contact-page-sparkle {
+    font-size: 31px;
+  }
+
+  .sparkle-a {
+    top: 28px;
+    left: 9%;
+  }
+
+  .sparkle-b {
+    bottom: 33px;
+    right: 8%;
+  }
+
+  .contact-options {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    padding: 42px 20px 65px;
+  }
+
+  .contact-option {
+    min-height: 250px;
+    padding: 25px;
+  }
+
+  .contact-option p {
+    min-height: 0;
+  }
+
+  .craft-detail {
+    padding: 25px 20px 60px;
+  }
+
+  .back-link {
+    margin-bottom: 20px;
+  }
+
+  .craft-detail-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .craft-detail-art {
+    min-height: 300px;
+  }
+
+  .detail-art-ring {
+    width: 210px;
+    height: 210px;
+  }
+
+  .detail-art-emoji {
+    width: 160px;
+    height: 160px;
+    font-size: 86px;
+  }
+
+  .craft-detail-copy h1 {
+    font-size: 42px;
+  }
+
+  .site-footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .footer-note {
+    display: none;
+  }
+}
+
+/*# sourceMappingURL=app_styles_responsive_css_1igg3k2-ikub5._.single.css.map*/

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/styles/crafts.css"],"sourcesContent":[".crafts-hero {\n  background: radial-gradient(circle at 83% 45%, #e8b5ae 0 96px, transparent 97px),\r\n    var(--cream);\n  min-height: 350px;\n}\n\n.page-hero-doodle {\n  color: #fffaf0;\n  font-size: 85px;\n  position: absolute;\n  top: 115px;\n  right: max(15%, 50% - 450px);\n  transform: rotate(12deg);\n}\n\n.crafts-page-gallery {\n  padding-top: 66px;\n}\n\n.crafts-page-gallery .gallery-tools {\n  z-index: 1;\n  margin-top: -30px;\n  position: relative;\n}\n"],"names":[],"mappings":"AAAA;;;;;AAMA;;;;;;;;;AASA;;;;AAIA"}}]
+}

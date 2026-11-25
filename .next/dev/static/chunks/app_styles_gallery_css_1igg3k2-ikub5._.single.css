@@ -1,0 +1,218 @@
+/* [project]/app/styles/gallery.css [app-client] (css) */
+.gallery-section {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 98px 9.5% 105px;
+}
+
+.gallery-tools {
+  border: 1px solid var(--line);
+  background: #fffefa;
+  border-radius: 13px;
+  padding: 19px;
+}
+
+.search-box {
+  background: #fff;
+  border: 1px solid #ece6dc;
+  border-radius: 7px;
+  align-items: center;
+  gap: 10px;
+  min-height: 47px;
+  padding: 0 13px;
+  display: flex;
+}
+
+.search-box input {
+  width: 100%;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  outline: 0;
+  padding: 12px 0;
+  font-size: 11px;
+}
+
+.search-box input::placeholder {
+  color: #a49d93;
+}
+
+.search-box:focus-within {
+  border-color: #d7a09a;
+  box-shadow: 0 0 0 3px #f4a6a21c;
+}
+
+.search-box kbd {
+  color: #aaa297;
+  font-family: var(--sans);
+  letter-spacing: 1px;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.category-list {
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 14px;
+  display: flex;
+}
+
+.gallery-result {
+  color: #999187;
+  justify-content: space-between;
+  margin: 23px 0 14px;
+  font-size: 9px;
+  display: flex;
+}
+
+.craft-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  display: grid;
+}
+
+.art-sunshine {
+  background: #f3cb81;
+}
+
+.art-lotus {
+  background: #e9b2b5;
+}
+
+.art-garden {
+  background: #a4bb8f;
+}
+
+.art-clay {
+  background: #dbad83;
+}
+
+.art-paint {
+  background: #91b5bd;
+}
+
+.art-wearable {
+  background: #edac83;
+}
+
+.art-lantern {
+  background: #e5946f;
+}
+
+.art-keepsake {
+  background: #c4a4c7;
+}
+
+.art-index {
+  color: #ffffffc9;
+  letter-spacing: 1px;
+  font-size: 9px;
+  font-weight: 700;
+  position: absolute;
+  top: 14px;
+  left: 15px;
+}
+
+.art-emoji {
+  z-index: 1;
+  background: #fff8ed;
+  border: 6px solid #fff8ed;
+  border-radius: 50%;
+  place-items: center;
+  width: 106px;
+  height: 106px;
+  font-size: 58px;
+  transition: transform .18s;
+  display: grid;
+  box-shadow: 0 8px 20px #34231626;
+}
+
+.art-sticker {
+  z-index: 2;
+  color: #5e5147;
+  font-family: var(--serif);
+  background: #fffdf0e8;
+  border-radius: 20px;
+  padding: 6px 9px;
+  font-size: 9px;
+  font-style: italic;
+  position: absolute;
+  bottom: 11px;
+  right: 10px;
+}
+
+.craft-info {
+  min-height: 126px;
+  padding: 16px 17px 19px;
+  position: relative;
+}
+
+.craft-category {
+  color: var(--pink-dark);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.craft-info h3 {
+  font-family: var(--serif);
+  letter-spacing: -.3px;
+  margin: 7px 22px 5px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.craft-info p {
+  color: var(--muted);
+  margin: 0;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.card-arrow {
+  color: #a39a8c;
+  font-size: 13px;
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+.empty-state {
+  text-align: center;
+  border: 1px dashed #e6ddd1;
+  border-radius: 10px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 240px;
+  display: flex;
+}
+
+.empty-state > span {
+  font-size: 27px;
+}
+
+.empty-state h3 {
+  font-family: var(--serif);
+  margin: 11px 0 4px;
+  font-size: 20px;
+}
+
+.empty-state p {
+  color: var(--muted);
+  margin: 0 0 14px;
+  font-size: 11px;
+}
+
+.home-gallery .gallery-tools {
+  display: none;
+}
+
+.gallery-more {
+  justify-content: center;
+  margin-top: 30px;
+  display: flex;
+}
+
+/*# sourceMappingURL=app_styles_gallery_css_1igg3k2-ikub5._.single.css.map*/

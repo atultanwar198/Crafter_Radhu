@@ -1,0 +1,131 @@
+/* [project]/app/components/BTN/StarBtn.css [app-client] (css) */
+.star-button {
+  color: #181818;
+  cursor: pointer;
+  isolation: isolate;
+  background: #ffcba5;
+  border: 2px solid #fec195;
+  border-radius: 8px;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 18px;
+  font-size: 17px;
+  font-weight: 500;
+  transition: all .3s ease-in-out;
+  display: inline-flex;
+  position: relative;
+  overflow: visible;
+  box-shadow: 0 0 #fec1958c;
+}
+
+.button-text {
+  z-index: 1;
+  position: relative;
+}
+
+.star {
+  color: gold;
+  fill: gold;
+  stroke: gold;
+  z-index: -1;
+  opacity: 0;
+  pointer-events: none;
+  transition: all .8s cubic-bezier(.05, .83, .43, .96);
+  position: absolute;
+}
+
+.star-1 {
+  width: 25px;
+  top: 20%;
+  left: 20%;
+}
+
+.star-2 {
+  width: 15px;
+  top: 45%;
+  left: 45%;
+}
+
+.star-3 {
+  width: 8px;
+  top: 40%;
+  left: 40%;
+}
+
+.star-4 {
+  width: 12px;
+  top: 20%;
+  left: 40%;
+}
+
+.star-5 {
+  width: 18px;
+  top: 25%;
+  left: 45%;
+}
+
+.star-6 {
+  width: 8px;
+  top: 5%;
+  left: 50%;
+}
+
+.star-button:hover {
+  color: #ea7d00;
+  background: none;
+  box-shadow: 0 0 25px #fec1958c;
+}
+
+.star-button:hover .star {
+  opacity: 1;
+  filter: drop-shadow(0 0 6px gold);
+  z-index: 2;
+}
+
+.star-button:hover .star-1 {
+  top: -80%;
+  left: -30%;
+}
+
+.star-button:hover .star-2 {
+  top: -25%;
+  left: 10%;
+}
+
+.star-button:hover .star-3 {
+  top: 55%;
+  left: 25%;
+}
+
+.star-button:hover .star-4 {
+  top: 30%;
+  left: 80%;
+}
+
+.star-button:hover .star-5 {
+  top: 25%;
+  left: 115%;
+}
+
+.star-button:hover .star-6 {
+  top: 5%;
+  left: 60%;
+}
+
+.star-button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.star-button:disabled:hover {
+  color: #181818;
+  background: #fec195;
+}
+
+.star-button:focus-visible {
+  outline-offset: 4px;
+  outline: 3px solid #d97706;
+}
+
+/*# sourceMappingURL=app_components_BTN_StarBtn_css_1igg3k2-ikub5._.single.css.map*/

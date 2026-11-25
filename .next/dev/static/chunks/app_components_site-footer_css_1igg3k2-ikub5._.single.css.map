@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/components/site-footer.css"],"sourcesContent":[".site-footer {\n  color: #8e877d;\n  justify-content: space-between;\n  align-items: center;\n  max-width: 1240px;\n  min-height: 74px;\n  margin: 0 auto;\n  padding: 15px 9.5%;\n  font-size: 9px;\n  display: flex;\n}\n\n.footer-brand {\n  color: var(--ink);\n  font-family: var(--serif);\n  font-size: 13px;\n}\n\n.footer-brand strong {\n  color: var(--pink-dark);\n}\n\n.footer-note {\n  align-items: center;\n  gap: 5px;\n  display: inline-flex;\n}\n\n.footer-note svg {\n  color: var(--pink-dark);\n}\n\n.site-footer > a:last-child {\n  align-items: center;\n  gap: 6px;\n  display: inline-flex;\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;;;;;AAYA;;;;;;AAMA;;;;AAIA;;;;;;AAMA;;;;AAIA"}}]
+}

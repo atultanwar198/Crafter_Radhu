@@ -1,0 +1,34 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/crafts/layout,_N_T_/crafts/page,_N_T_/crafts"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/crafts/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/43f7bbfadfd05417c15172fbfbf29dd8eb5714dc2bfc2cd8ec87264d31e2e46e/$/crafts",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/crafts/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/globals.css"],"sourcesContent":["﻿@import \"./styles/base.css\";\n@import \"./styles/header.css\";\n@import \"./styles/footer.css\";\n@import \"./styles/home.css\";\n@import \"./styles/gallery.css\";\n@import \"./styles/about.css\";\n@import \"./styles/crafts.css\";\n@import \"./styles/contact.css\";\n@import \"./styles/detail.css\";\n@import \"./styles/animations.css\";\n@import \"./styles/responsive.css\";\n\r\n"],"names":[],"mappings":""}}]
+}

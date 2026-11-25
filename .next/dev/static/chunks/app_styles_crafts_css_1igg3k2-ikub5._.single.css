@@ -1,0 +1,27 @@
+/* [project]/app/styles/crafts.css [app-client] (css) */
+.crafts-hero {
+  background: radial-gradient(circle at 83% 45%, #e8b5ae 0 96px, transparent 97px),
+    var(--cream);
+  min-height: 350px;
+}
+
+.page-hero-doodle {
+  color: #fffaf0;
+  font-size: 85px;
+  position: absolute;
+  top: 115px;
+  right: max(15%, 50% - 450px);
+  transform: rotate(12deg);
+}
+
+.crafts-page-gallery {
+  padding-top: 66px;
+}
+
+.crafts-page-gallery .gallery-tools {
+  z-index: 1;
+  margin-top: -30px;
+  position: relative;
+}
+
+/*# sourceMappingURL=app_styles_crafts_css_1igg3k2-ikub5._.single.css.map*/

@@ -1,0 +1,155 @@
+/* [project]/app/styles/base.css [app-client] (css) */
+:root {
+  --ink: #292521;
+  --muted: #77716a;
+  --paper: #fffdf8;
+  --cream: #f9f4e9;
+  --pink: #f4a6a2;
+  --pink-dark: #df7777;
+  --orange: #f4a44d;
+  --green: #83aa78;
+  --purple: #a58bc7;
+  --line: #e8e1d6;
+  --sans: "DM Sans", Arial, sans-serif;
+  --serif: "Playfair Display", Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input {
+  font: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.play-icon {
+  width: 21px;
+  height: 21px;
+  color: var(--pink-dark);
+  border: 1px solid #e8b3a5;
+  border-radius: 50%;
+  place-items: center;
+  padding-left: 2px;
+  font-size: 8px;
+  display: grid;
+}
+
+.note-line {
+  background: var(--orange);
+  width: 25px;
+  height: 1px;
+}
+
+.caption-bottom {
+  color: #76956c;
+  top: auto;
+  bottom: 29px;
+  right: 21px;
+  transform: rotate(-6deg);
+}
+
+.scroll-line {
+  background: #c8bfb2;
+  width: 31px;
+  height: 1px;
+}
+
+.search-icon {
+  color: var(--pink-dark);
+  font-size: 25px;
+  line-height: 1;
+  transform: rotate(-25deg);
+}
+
+.sparkle-one {
+  top: 34px;
+  right: 25%;
+}
+
+.contact-sparkle {
+  color: #dfa14a;
+  font-size: 32px;
+  position: absolute;
+  top: 50px;
+  left: 22%;
+}
+
+.contact-flower {
+  color: #d0827a;
+  font-size: 52px;
+  position: absolute;
+}
+
+.flower-left {
+  bottom: 25px;
+  left: 15%;
+  transform: rotate(-18deg);
+}
+
+.flower-right {
+  color: #e3aa60;
+  top: 52px;
+  right: 17%;
+  transform: rotate(15deg);
+}
+
+.sr-only {
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  position: absolute;
+  overflow: hidden;
+}
+
+.skip-link {
+  z-index: 20;
+  color: #fff;
+  background: var(--ink);
+  border-radius: 6px;
+  padding: 10px 14px;
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  transform: translateY(-160%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.value-number {
+  color: #b7ada0;
+  letter-spacing: 1px;
+  font-size: 9px;
+  font-weight: 700;
+  position: absolute;
+  top: 22px;
+  right: 22px;
+}
+
+/*# sourceMappingURL=app_styles_base_css_1igg3k2-ikub5._.single.css.map*/

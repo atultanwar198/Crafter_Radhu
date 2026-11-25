@@ -1,0 +1,282 @@
+/* [project]/app/styles/home.css [app-client] (css) */
+.hero {
+  grid-template-columns: 1fr .9fr;
+  align-items: center;
+  max-width: 1240px;
+  min-height: 610px;
+  margin: 0 auto;
+  padding: 94px 9.5% 90px;
+  display: grid;
+  position: relative;
+  overflow: hidden;
+}
+
+.eyebrow, .section-label {
+  color: var(--muted);
+  letter-spacing: 1.45px;
+  text-transform: uppercase;
+  align-items: center;
+  gap: 9px;
+  font-size: 9px;
+  font-weight: 700;
+  display: flex;
+}
+
+.eyebrow {
+  letter-spacing: .4px;
+  text-transform: none;
+  margin-bottom: 24px;
+}
+
+.eyebrow-dot {
+  background: var(--green);
+  border-radius: 50%;
+  width: 7px;
+  height: 7px;
+  box-shadow: 0 0 0 4px #83aa7824;
+}
+
+.hero h1, .section-heading h2, .intro-content h2, .contact-section h2 {
+  font-family: var(--serif);
+  letter-spacing: -2.7px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-size: clamp(58px, 6.5vw, 82px);
+  line-height: .99;
+}
+
+.hero h1 > span {
+  color: var(--pink-dark);
+}
+
+.hero h1 em, .section-heading h2 em, .contact-section h2 em {
+  color: var(--pink-dark);
+  font-weight: 600;
+}
+
+.hero-description {
+  max-width: 390px;
+  color: var(--muted);
+  margin: 24px 0 25px;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.hero-actions {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 13px;
+  display: flex;
+}
+
+.hero-note {
+  color: #948c82;
+  font-family: var(--serif);
+  align-items: center;
+  gap: 10px;
+  margin-top: 37px;
+  font-size: 12px;
+  font-style: italic;
+  display: flex;
+}
+
+.hero-flower {
+  background: #fff8df;
+  border-radius: 50%;
+  place-items: center;
+  width: 170px;
+  height: 170px;
+  font-size: 99px;
+  display: grid;
+  transform: rotate(10deg);
+  box-shadow: 0 12px 30px #4f453b24;
+}
+
+.hero-doodle {
+  z-index: 1;
+  color: var(--pink-dark);
+  place-items: center;
+  display: grid;
+  position: absolute;
+}
+
+.hero-bottom {
+  color: #9c958b;
+  letter-spacing: 1px;
+  align-items: center;
+  gap: 13px;
+  font-size: 8px;
+  font-weight: 700;
+  display: flex;
+  position: absolute;
+  bottom: 25px;
+  left: 9.5%;
+  right: 9.5%;
+}
+
+.intro-section {
+  background: var(--cream);
+  grid-template-columns: .65fr 1.35fr;
+  gap: 30px;
+  padding: 91px max(9.5%, 50% - 500px) 98px;
+  display: grid;
+  position: relative;
+  overflow: hidden;
+}
+
+.section-label span {
+  color: var(--pink-dark);
+}
+
+.intro-content {
+  max-width: 620px;
+}
+
+.intro-content h2 {
+  letter-spacing: -1.5px;
+  font-size: clamp(33px, 4vw, 46px);
+  position: relative;
+}
+
+.heading-flower {
+  color: var(--orange);
+  font-family: var(--sans);
+  margin-left: 12px;
+  font-size: 27px;
+  position: absolute;
+  top: -13px;
+}
+
+.intro-content p, .section-heading > p, .contact-section > p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.intro-content p {
+  max-width: 600px;
+  margin: 15px 0 18px;
+}
+
+.text-button {
+  color: var(--ink);
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.text-button span {
+  color: var(--pink-dark);
+  margin-left: 7px;
+}
+
+.text-button:hover {
+  color: var(--pink-dark);
+}
+
+.intro-stamp {
+  color: #bd807b;
+  letter-spacing: 1px;
+  border: 1px solid #d5aaa0;
+  border-radius: 50%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 80px;
+  height: 80px;
+  font-size: 7px;
+  font-weight: 700;
+  line-height: 1.35;
+  display: flex;
+  position: absolute;
+  bottom: 34px;
+  right: 11%;
+  transform: rotate(12deg);
+}
+
+.intro-stamp strong {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.section-heading {
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 35px;
+  margin-bottom: 38px;
+  display: flex;
+}
+
+.section-heading h2 {
+  letter-spacing: -2px;
+  margin-top: 16px;
+  font-size: clamp(43px, 5vw, 59px);
+  line-height: 1.04;
+}
+
+.section-heading > p {
+  max-width: 305px;
+  margin: 0 0 5px;
+}
+
+.contact-section {
+  text-align: center;
+  background: #f5dfd9;
+  padding: 85px 20px 94px;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-section .section-label {
+  color: #896f69;
+  justify-content: center;
+}
+
+.contact-section h2 {
+  letter-spacing: -2px;
+  margin-top: 19px;
+  font-size: clamp(42px, 5.2vw, 62px);
+  line-height: 1.08;
+}
+
+.contact-section h2 em {
+  color: #c66d72;
+}
+
+.contact-section > p {
+  color: #806f69;
+  max-width: 370px;
+  margin: 15px auto 23px;
+}
+
+.home-intro {
+  scroll-margin-top: 20px;
+}
+
+.home-gallery {
+  padding-top: 86px;
+}
+
+.home-contact {
+  margin-top: 0;
+}
+
+.inner-page {
+  min-height: 60vh;
+}
+
+.page-hero {
+  background: var(--cream);
+  min-height: 400px;
+  padding: 92px max(9.5%, 50% - 510px) 82px;
+  position: relative;
+  overflow: hidden;
+}
+
+/*# sourceMappingURL=app_styles_home_css_1igg3k2-ikub5._.single.css.map*/

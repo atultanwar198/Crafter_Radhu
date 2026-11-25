@@ -1,0 +1,95 @@
+/* [project]/app/components/BTN/YoutubeBtn.css [app-client] (css) */
+.follow-btn {
+  cursor: pointer;
+  background-color: #fff;
+  border: 1px solid red;
+  border-radius: 30px;
+  flex-shrink: 0;
+  width: 130px;
+  height: 35px;
+  padding: 0;
+  transition: transform .3s;
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+}
+
+.follow-icon {
+  z-index: 2;
+  background-color: #0000;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 33px;
+  height: 33px;
+  transition: transform .5s;
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.youtube-icon {
+  color: red;
+  width: 22px;
+  height: auto;
+}
+
+.follow-text {
+  white-space: nowrap;
+  color: #181818;
+  font-size: 15px;
+  font-weight: 600;
+  transition: opacity .3s;
+  position: absolute;
+  top: 50%;
+  left: 29px;
+  right: 5px;
+  transform: translateY(-50%);
+}
+
+.follow-count {
+  white-space: nowrap;
+  color: #fff;
+  z-index: 1;
+  font-size: 14px;
+  font-weight: 700;
+  transition: left .6s;
+  position: absolute;
+  top: 50%;
+  left: -50px;
+  transform: translateY(-50%);
+}
+
+.follow-btn:hover .follow-icon {
+  background-color: #fff;
+  transform: translateX(96px);
+}
+
+.follow-btn:hover {
+  background-color: red;
+}
+
+.follow-btn:hover .follow-count {
+  left: 43px;
+}
+
+.follow-btn:hover .follow-text {
+  opacity: 0;
+}
+
+.follow-btn:active {
+  transform: scale(1.03);
+}
+
+.follow-btn:focus-visible {
+  outline-offset: 3px;
+  outline: 2px solid red;
+}
+
+.follow-btn:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+/*# sourceMappingURL=app_components_BTN_YoutubeBtn_css_1igg3k2-ikub5._.single.css.map*/

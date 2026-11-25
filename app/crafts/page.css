@@ -1,0 +1,272 @@
+/* ---------- Crafts hero ---------- */
+
+.crafts-hero {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --shelf-wall: #f0cfc7;
+  --shelf-wood: #b98757;
+  --shelf-wood-dark: #9a6d43;
+  --hero-ink: var(--ink, #2b2320);
+
+  background: var(--cream) !important;
+  min-height: 0;
+  padding: clamp(64px, 8vw, 92px) max(5%, calc((100% - 1240px) / 2));
+}
+
+.crafts-hero-inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: clamp(40px, 7vw, 88px);
+  text-align: left;
+  max-width: 1240px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+@media (min-width: 860px) {
+  .crafts-hero-inner {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  }
+}
+
+/* Copy */
+
+.crafts-hero-copy h1 {
+  margin: 0 0 20px;
+  font-size: clamp(2.75rem, 7vw, 5.25rem);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+}
+
+.crafts-hero-copy h1 em {
+  color: var(--pink-dark);
+  font-style: normal;
+}
+
+.crafts-hero-copy p {
+  max-width: 34ch;
+  margin: 0 0 30px;
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  line-height: 1.55;
+}
+
+.crafts-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 28px;
+  border-radius: 999px;
+  background: var(--hero-ink);
+  color: var(--cream, #fbf5ea);
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 160ms var(--ease-out), background-color 160ms ease;
+}
+
+.crafts-hero-cta:active {
+  transform: scale(0.97);
+}
+
+.crafts-hero-cta:focus-visible {
+  outline: 3px solid #8e3b5a;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .crafts-hero-cta:hover {
+    background: #4a3a32;
+  }
+}
+
+/* The shelf */
+
+.shelf {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  justify-self: center;
+  padding-top: clamp(24px, 5vw, 48px);
+}
+
+/* soft "window" circle behind the pieces */
+.shelf::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  left: 50%;
+  bottom: -40px;
+  width: 62%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--shelf-wall);
+  transform: translateX(-50%);
+}
+
+.shelf-items {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 0 5%;
+}
+
+.shelf-item {
+  display: block;
+  height: auto;
+  flex: 0 0 auto;
+  overflow: visible;
+  filter: drop-shadow(0 3px 2px rgba(70, 45, 20, 0.22));
+  animation: shelf-set-down 400ms var(--ease-out) var(--delay, 0ms) both;
+}
+
+.item-yarn { width: 27%; --delay: 140ms; }
+.item-pot { width: 21%; --delay: 230ms; }
+.item-hoop { width: 29%; --delay: 340ms; }
+.item-spool { width: 17%; --delay: 420ms; }
+
+.shelf-plank {
+  position: relative;
+  z-index: 1;
+  height: 18px;
+  margin: -1px -3% 0;
+  border-radius: 4px;
+  background: linear-gradient(to bottom, #cf9f6d 0 5px, var(--shelf-wood) 5px);
+  box-shadow: 0 18px 22px -14px rgba(60, 40, 20, 0.4);
+}
+
+/* brackets under the plank */
+.shelf-plank::before,
+.shelf-plank::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  width: 10px;
+  height: 34px;
+  background: var(--shelf-wood-dark);
+  border-radius: 0 0 4px 4px;
+}
+
+.shelf-plank::before { left: 14%; }
+.shelf-plank::after { right: 14%; }
+
+/* One orchestrated moment: the pieces are set down one after another. */
+@keyframes shelf-set-down {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shelf-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shelf-item {
+    animation-name: shelf-fade;
+    animation-duration: 200ms;
+    animation-delay: 0ms;
+  }
+}
+
+/* ---------- Gallery section ---------- */
+
+.crafts-page-gallery {
+  padding-top: 58px;
+  scroll-margin-top: 24px;
+}
+
+.crafts-page-gallery .gallery-tools {
+  z-index: 1;
+  position: relative;
+}
+
+@media (max-width: 859px) {
+  .crafts-hero {
+    padding: 58px 7% 64px;
+  }
+
+  .crafts-hero-inner {
+    gap: 34px;
+  }
+
+  .shelf {
+    max-width: 430px;
+  }
+
+  .crafts-page-gallery {
+    padding-top: 42px;
+  }
+}
+
+@media (max-width: 560px) {
+  .page-hero.crafts-hero {
+    min-height: auto;
+    padding: 38px 20px 44px;
+    background: var(--cream) !important;
+  }
+
+  .crafts-hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    max-width: 100%;
+    gap: 28px;
+  }
+
+  .crafts-hero-copy {
+    width: 100%;
+    text-align: left;
+  }
+
+  .crafts-hero-copy h1 {
+    width: 100%;
+    margin-bottom: 16px;
+    font-size: clamp(42px, 12.5vw, 54px);
+    line-height: 1;
+  }
+
+  .crafts-hero-copy p {
+    width: 100%;
+    max-width: 32ch;
+    margin-bottom: 22px;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .crafts-hero-cta {
+    min-height: 46px;
+    padding: 0 21px;
+  }
+
+  .crafts-hero .shelf {
+    width: min(100%, 330px);
+    max-width: none;
+    justify-self: center;
+    margin-top: 0;
+  }
+
+  .gallery-section.crafts-page-gallery {
+    width: 100%;
+    padding-top: 32px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .crafts-page-gallery .gallery-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .crafts-page-gallery .gallery-tools {
+    width: 100%;
+  }
+}

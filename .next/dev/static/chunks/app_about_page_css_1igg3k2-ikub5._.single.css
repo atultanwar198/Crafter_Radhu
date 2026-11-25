@@ -1,0 +1,195 @@
+/* [project]/app/about/page.css [app-client] (css) */
+.crafts-hero {
+  --ease-out: cubic-bezier(.23, 1, .32, 1);
+  --shelf-wall: #f0cfc7;
+  --shelf-wood: #b98757;
+  --shelf-wood-dark: #9a6d43;
+  --hero-ink: var(--ink, #2b2320);
+  background: var(--cream);
+  min-height: 0;
+}
+
+.crafts-hero-inner {
+  text-align: left;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: clamp(40px, 7vw, 88px);
+  display: grid;
+}
+
+@media (min-width: 860px) {
+  .crafts-hero-inner {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  }
+}
+
+.crafts-hero-copy h1 {
+  letter-spacing: -.02em;
+  margin: 0 0 20px;
+  font-size: clamp(2.75rem, 7vw, 5.25rem);
+  line-height: .98;
+}
+
+.crafts-hero-copy p {
+  max-width: 34ch;
+  margin: 0 0 30px;
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  line-height: 1.55;
+}
+
+.crafts-hero-cta {
+  background: var(--hero-ink);
+  min-height: 48px;
+  color: var(--cream, #fbf5ea);
+  transition: transform .16s var(--ease-out), background-color .16s ease;
+  border-radius: 999px;
+  align-items: center;
+  padding: 0 28px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.crafts-hero-cta:active {
+  transform: scale(.97);
+}
+
+.crafts-hero-cta:focus-visible {
+  outline-offset: 3px;
+  outline: 3px solid #8e3b5a;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .crafts-hero-cta:hover {
+    background: #4a3a32;
+  }
+}
+
+.shelf {
+  justify-self: center;
+  width: 100%;
+  max-width: 520px;
+  padding-top: clamp(24px, 5vw, 48px);
+  position: relative;
+}
+
+.shelf:before {
+  content: "";
+  z-index: 0;
+  aspect-ratio: 1;
+  background: var(--shelf-wall);
+  border-radius: 50%;
+  width: 62%;
+  position: absolute;
+  bottom: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.shelf-items {
+  z-index: 1;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0 5%;
+  display: flex;
+  position: relative;
+}
+
+.shelf-item {
+  filter: drop-shadow(0 3px 2px #462d1438);
+  height: auto;
+  animation: shelf-set-down .4s var(--ease-out) var(--delay, 0s) both;
+  flex: none;
+  display: block;
+  overflow: visible;
+}
+
+.item-yarn {
+  --delay: .14s;
+  width: 27%;
+}
+
+.item-pot {
+  --delay: .23s;
+  width: 21%;
+}
+
+.item-hoop {
+  --delay: .34s;
+  width: 29%;
+}
+
+.item-spool {
+  --delay: .42s;
+  width: 17%;
+}
+
+.shelf-plank {
+  z-index: 1;
+  background: linear-gradient(to bottom, #cf9f6d 0 5px, var(--shelf-wood) 5px);
+  border-radius: 4px;
+  height: 18px;
+  margin: -1px -3% 0;
+  position: relative;
+  box-shadow: 0 18px 22px -14px #3c281466;
+}
+
+.shelf-plank:before, .shelf-plank:after {
+  content: "";
+  background: var(--shelf-wood-dark);
+  border-radius: 0 0 4px 4px;
+  width: 10px;
+  height: 34px;
+  position: absolute;
+  top: 100%;
+}
+
+.shelf-plank:before {
+  left: 14%;
+}
+
+.shelf-plank:after {
+  right: 14%;
+}
+
+@keyframes shelf-set-down {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shelf-fade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shelf-item {
+    animation-name: shelf-fade;
+    animation-duration: .2s;
+    animation-delay: 0s;
+  }
+}
+
+.crafts-page-gallery {
+  padding-top: 66px;
+  scroll-margin-top: 24px;
+}
+
+.crafts-page-gallery .gallery-tools {
+  z-index: 1;
+  position: relative;
+}
+
+/*# sourceMappingURL=app_about_page_css_1igg3k2-ikub5._.single.css.map*/
